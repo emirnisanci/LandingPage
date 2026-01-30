@@ -1,4 +1,5 @@
-import { Calendar, Mail, MapPin, Facebook, Twitter, Instagram, Linkedin, Youtube } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { Calendar, Mail, Facebook, Twitter, Instagram, Linkedin, Youtube } from 'lucide-react';
 
 export function FooterSection() {
   return (
@@ -77,8 +78,8 @@ export function FooterSection() {
               © 2026 EventHub. Tüm hakları saklıdır.
             </p>
             <div className="flex flex-wrap gap-6 text-sm text-gray-400">
-              <a href="#" className="hover:text-white transition-colors">Gizlilik Politikası</a>
-              <a href="#" className="hover:text-white transition-colors">Kullanım Şartları</a>
+              <Link to="/privacy" className="hover:text-white transition-colors">Gizlilik Politikası</Link>
+              <Link to="/terms" className="hover:text-white transition-colors">Kullanım Koşulları</Link>
               <a href="#" className="hover:text-white transition-colors">Çerez Politikası</a>
               <a href="#" className="hover:text-white transition-colors">KVKK</a>
             </div>
