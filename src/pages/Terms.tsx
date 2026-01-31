@@ -7,7 +7,7 @@ export function Terms() {
   return (
     <div className="min-h-screen bg-white">
       <Navbar />
-      <main className="pt-28 pb-16 px-4 sm:px-6 lg:px-8">
+      <main className="pt-32 sm:pt-36 pb-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto">
           <Link
             to="/"
