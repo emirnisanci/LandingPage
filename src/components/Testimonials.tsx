@@ -5,7 +5,7 @@ const testimonials = [
     name: 'Ayşe Yılmaz',
     role: 'Kamp Tutkunusu',
     rating: 5,
-    text: 'EventHub sayesinde benimle aynı hobiye sahip harika insanlarla tanıştım. Her hafta sonu yeni bir maceraya atılıyoruz!',
+    text: 'PlanIn sayesinde benimle aynı hobiye sahip harika insanlarla tanıştım. Her hafta sonu yeni bir maceraya atılıyoruz!',
     avatar: 'AY'
   },
   {

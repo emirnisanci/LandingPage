@@ -68,7 +68,7 @@ export function CTASection() {
             <div className="absolute -inset-4 bg-white/20 rounded-3xl blur-2xl"></div>
             <ImageWithFallback 
               src="https://images.unsplash.com/photo-1669311540088-8d44f4ab2cd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2JpbGUlMjBhcHAlMjBzb2NpYWx8ZW58MXx8fHwxNzY5MjgwMDA0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-              alt="EventHub Mobile App"
+              alt="PlanIn Mobil Uygulama"
               className="relative rounded-3xl shadow-2xl w-full"
             />
           </div>

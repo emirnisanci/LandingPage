@@ -1,4 +1,4 @@
-import { Menu, X, Calendar } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
 
 export function Navbar() {
@@ -9,10 +9,8 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-[#6C6FD9] to-[#E4A9B2] flex items-center justify-center">
-              <Calendar className="w-6 h-6 text-white" />
-            </div>
-            <span className="text-2xl text-gray-900">EventHub</span>
+            <img src="/logo.png" alt="PlanIn" className="w-10 h-10 rounded-2xl object-cover" />
+            <span className="text-2xl text-gray-900">PlanIn</span>
           </div>
           
           <div className="hidden md:flex items-center gap-8">
